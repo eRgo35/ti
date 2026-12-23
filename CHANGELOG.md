@@ -6,6 +6,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.7.1] - 2026-12-24
+
+### Security
+- `ti` no longer depends on the `zip` crate, which had two security advisories (one critical: a crafted archive could overwrite files; one medium: AES authentication bypass). It came in through `figlet-rs`, which only uses it for zipped fonts. `ti` never opened zipped fonts, so 1.7.0 was not exploitable this way.
+
+### Changed
+- The code that reads and draws FIGlet fonts is now part of `ti` (adapted from figlet-rs 1.0.0, Apache-2.0, see `LICENSE-APACHE`). Fonts load and look the same as before.
+- Dependencies: clap 4.6.9.
+
 ## [1.7.0] - 2026-11-18
 
 ### Added

@@ -11,10 +11,10 @@ use crossterm::{
     style::{Attribute, Color, Print, ResetColor, SetAttribute, SetForegroundColor},
     terminal::{self, Clear, ClearType},
 };
-use figlet_rs::FIGlet;
 
 use crate::{
     app::{App, Update},
+    figlet::FIGlet,
     pomodoro::Pomodoro,
     timer::Timer,
 };
@@ -96,10 +96,7 @@ fn handle_keyboard(
 /// Lines of the big clock. Falls back to plain text if the font cannot render
 /// the time.
 fn render_lines(font: &FIGlet, time: &str) -> Vec<String> {
-    let lines: Vec<String> = font
-        .convert(time)
-        .map(|figure| figure.to_string().lines().map(str::to_owned).collect())
-        .unwrap_or_default();
+    let lines = font.render(time);
 
     if lines.is_empty() {
         vec![time.to_owned()]

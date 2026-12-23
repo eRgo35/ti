@@ -1,6 +1,7 @@
 mod app;
 mod args;
 mod cache;
+mod figlet;
 mod font;
 mod interface;
 mod pomodoro;
