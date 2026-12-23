@@ -1,6 +1,6 @@
 use std::panic::{self, AssertUnwindSafe};
 
-use figlet_rs::FIGlet;
+use crate::figlet::FIGlet;
 
 const ANSI_MONO: &str = include_str!("../resources/ANSI_Mono.flf");
 
@@ -9,10 +9,10 @@ const ANSI_MONO: &str = include_str!("../resources/ANSI_Mono.flf");
 /// being silently replaced.
 pub fn load_font(path: &str) -> Result<FIGlet, String> {
     if path.is_empty() {
-        return FIGlet::from_content(ANSI_MONO).or_else(|_| FIGlet::standard());
+        return FIGlet::from_content(ANSI_MONO);
     }
 
-    // The figlet-rs parser can still panic on some malformed headers (for
+    // The parser can still panic on some malformed headers (for
     // example a zero height) instead of returning an error.
     let content =
         std::fs::read_to_string(path).map_err(|err| format!("cannot read font '{path}': {err}"))?;
@@ -23,13 +23,10 @@ pub fn load_font(path: &str) -> Result<FIGlet, String> {
         .map_err(|err| format!("invalid font '{path}': {err}"))
 }
 
-/// figlet-rs loads fonts with missing glyphs and silently skips them when
+/// The parser loads fonts with missing glyphs and silently skips them when
 /// rendering, so a truncated file would draw a broken clock.
 fn require_clock_glyphs(font: FIGlet) -> Result<FIGlet, String> {
-    match "0123456789:"
-        .chars()
-        .find(|c| !font.fonts.contains_key(&u32::from(*c)))
-    {
+    match "0123456789:".chars().find(|c| !font.has_glyph(*c)) {
         Some(missing) => Err(format!("no glyph for '{missing}'")),
         None => Ok(font),
     }
@@ -58,7 +55,7 @@ mod tests {
     #[test]
     fn empty_path_loads_embedded_default() {
         let font = load_font("").unwrap();
-        assert!(font.convert("00:00:00").is_some());
+        assert!(!font.render("00:00:00").is_empty());
     }
 
     #[test]
