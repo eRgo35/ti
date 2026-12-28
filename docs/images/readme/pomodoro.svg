@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="486" viewBox="0 0 1200 486" role="img" aria-labelledby="title desc">
+  <title id="title">One pomodoro cycle</title>
+  <desc id="desc">Four 25 minute work sessions with 5 minute breaks between them, then a 15 minute long break. Below, the first break on screen: 00:05:00 in green block digits.</desc>
+  <rect x="1" y="1" width="1198" height="484" rx="24" fill="#0F1214" stroke="#2B3238" stroke-width="2"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+  <text x="54" y="66" font-size="26" fill="#A9B4BC">$ <tspan fill="#F2F5F7">ti pomodoro</tspan></text>
+  <rect x="54.0" y="104" width="199.2" height="64" rx="8" fill="#F2F5F7"/><text x="153.6" y="145" font-size="24" fill="#0F1214" text-anchor="middle" font-weight="700">WORK 1/4</text><text x="153.6" y="204" font-size="22" fill="#A9B4BC" text-anchor="middle">25 min</text>
+  <rect x="261.2" y="104" width="39.8" height="64" rx="8" fill="#3FD15F"/><text x="281.2" y="204" font-size="22" fill="#3FD15F" text-anchor="middle">5</text>
+  <rect x="309.1" y="104" width="199.2" height="64" rx="8" fill="#F2F5F7"/><text x="408.7" y="145" font-size="24" fill="#0F1214" text-anchor="middle" font-weight="700">WORK 2/4</text><text x="408.7" y="204" font-size="22" fill="#A9B4BC" text-anchor="middle">25 min</text>
+  <rect x="516.3" y="104" width="39.8" height="64" rx="8" fill="#3FD15F"/><text x="536.2" y="204" font-size="22" fill="#3FD15F" text-anchor="middle">5</text>
+  <rect x="564.2" y="104" width="199.2" height="64" rx="8" fill="#F2F5F7"/><text x="663.8" y="145" font-size="24" fill="#0F1214" text-anchor="middle" font-weight="700">WORK 3/4</text><text x="663.8" y="204" font-size="22" fill="#A9B4BC" text-anchor="middle">25 min</text>
+  <rect x="771.4" y="104" width="39.8" height="64" rx="8" fill="#3FD15F"/><text x="791.3" y="204" font-size="22" fill="#3FD15F" text-anchor="middle">5</text>
+  <rect x="819.2" y="104" width="199.2" height="64" rx="8" fill="#F2F5F7"/><text x="918.8" y="145" font-size="24" fill="#0F1214" text-anchor="middle" font-weight="700">WORK 4/4</text><text x="918.8" y="204" font-size="22" fill="#A9B4BC" text-anchor="middle">25 min</text>
+  <rect x="1026.5" y="104" width="119.5" height="64" rx="8" fill="#3FD15F"/><text x="1086.2" y="145" font-size="24" fill="#0F1214" text-anchor="middle" font-weight="700">LONG</text><text x="1086.2" y="204" font-size="22" fill="#3FD15F" text-anchor="middle">15 min</text>
+  <path fill="#3FD15F" d="M68 252h84v28h-84zM194 252h84v28h-84zM446 252h84v28h-84zM572 252h98v28h-98zM824 252h84v28h-84zM950 252h84v28h-84zM54 280h28v28h-28zM110 280h56v28h-56zM180 280h28v28h-28zM236 280h56v28h-56zM348 280h28v28h-28zM432 280h28v28h-28zM488 280h56v28h-56zM572 280h28v28h-28zM726 280h28v28h-28zM810 280h28v28h-28zM866 280h56v28h-56zM936 280h28v28h-28zM992 280h56v28h-56zM54 308h28v28h-28zM96 308h28v28h-28zM138 308h28v28h-28zM180 308h28v28h-28zM222 308h28v28h-28zM264 308h28v28h-28zM432 308h28v28h-28zM474 308h28v28h-28zM516 308h28v28h-28zM572 308h98v28h-98zM810 308h28v28h-28zM852 308h28v28h-28zM894 308h28v28h-28zM936 308h28v28h-28zM978 308h28v28h-28zM1020 308h28v28h-28zM54 336h56v28h-56zM138 336h28v28h-28zM180 336h56v28h-56zM264 336h28v28h-28zM348 336h28v28h-28zM432 336h56v28h-56zM516 336h28v28h-28zM642 336h28v28h-28zM726 336h28v28h-28zM810 336h56v28h-56zM894 336h28v28h-28zM936 336h56v28h-56zM1020 336h28v28h-28zM68 364h84v28h-84zM194 364h84v28h-84zM446 364h84v28h-84zM572 364h98v28h-98zM824 364h84v28h-84zM950 364h84v28h-84z"/>
+  <text x="54" y="448" font-size="24" fill="#A9B4BC" >BREAK 1/4 | SPACE [Pause] | R [Reset] | N [Skip] | Q [Quit]</text>
+  </g>
+</svg>

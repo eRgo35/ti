@@ -1,6 +1,22 @@
-# ti
+<p align="center">
+  <img src="docs/images/readme/hero.svg" width="100%" alt="ti, a countdown and pomodoro timer for the terminal: ti 0:25:00 shows 00:24:59 in large block digits">
+</p>
 
-[![crates.io](https://img.shields.io/crates/v/ti.svg)](https://crates.io/crates/ti)
+<p align="center">
+  <a href="https://crates.io/crates/ti"><img src="https://img.shields.io/crates/v/ti.svg" alt="ti on crates.io"></a>
+  <a href="https://github.com/eRgo35/ti/actions/workflows/ci.yml"><img src="https://github.com/eRgo35/ti/actions/workflows/ci.yml/badge.svg?branch=senpai" alt="CI status"></a>
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <a href="#installation"><b>Install</b></a> ·
+  <a href="#setting-the-duration">Countdown</a> ·
+  <a href="#pomodoro">Pomodoro</a> ·
+  <a href="#key-bindings">Keys</a> ·
+  <a href="CHANGELOG.md">Changelog</a>
+</p>
+
+# ti
 
 A simple terminal countdown timer that draws the remaining time as large FIGlet text.
 
@@ -72,6 +88,10 @@ When the countdown reaches 0, the terminal bell rings and the screen flashes (it
 
 ### Pomodoro
 
+<p align="center">
+  <img src="docs/images/readme/pomodoro.svg" width="100%" alt="One pomodoro cycle: four 25 minute work sessions with 5 minute breaks between them, then a 15 minute long break. Breaks are drawn in green.">
+</p>
+
 `ti pomodoro` runs work sessions and breaks in a loop: 25 minutes of work, a 5 minute break, and a 15 minute long break after every 4th work session. When a phase ends, the terminal bell rings, the screen flashes for a second (in case the bell is muted), and the next phase starts on its own. Skipping with `N` doesn't ring.
 
 ```sh
@@ -127,3 +147,5 @@ A pomodoro session is cached separately, in `ti_pomodoro.tmp` (or the `--cache` 
 ## License
 
 MIT — see [LICENSE.md](LICENSE.md)
+
+The FIGlet code in `src/figlet.rs` is adapted from [figlet-rs](https://github.com/yuanbohan/rs-figlet), licensed under Apache-2.0: see [LICENSE-APACHE](LICENSE-APACHE).

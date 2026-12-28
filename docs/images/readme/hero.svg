@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="528" viewBox="0 0 1200 528" role="img" aria-labelledby="title desc">
+  <title id="title">ti</title>
+  <desc id="desc">ti, a countdown and pomodoro timer for the terminal. The command ti 0:25:00 draws the remaining time, 00:24:59, in large block digits.</desc>
+  <rect x="1" y="1" width="1198" height="526" rx="24" fill="#0F1214" stroke="#2B3238" stroke-width="2"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+  <path fill="#3FD15F" d="M54 52h96v22h-96zM198 52h24v22h-24zM90 74h24v22h-24zM198 74h24v22h-24zM90 96h24v22h-24zM198 96h24v22h-24zM90 118h24v22h-24zM198 118h24v22h-24zM90 140h24v22h-24zM198 140h24v22h-24z"/>
+  <text x="300" y="98" font-size="34" fill="#F2F5F7" font-weight="700">Countdown and pomodoro timer</text><text x="300" y="146" font-size="28" fill="#A9B4BC" >for your terminal, written in Rust</text>
+  <path d="M2 206H1198" stroke="#2B3238" stroke-width="2"/><text x="54" y="258" font-size="26" fill="#A9B4BC">$ <tspan fill="#F2F5F7">ti 0:25:00</tspan></text>
+  <path fill="#F2F5F7" d="M68 292h84v28h-84zM194 292h84v28h-84zM446 292h84v28h-84zM572 292h28v28h-28zM642 292h28v28h-28zM824 292h98v28h-98zM964 292h70v28h-70zM54 320h28v28h-28zM110 320h56v28h-56zM180 320h28v28h-28zM236 320h56v28h-56zM348 320h28v28h-28zM516 320h28v28h-28zM572 320h28v28h-28zM642 320h28v28h-28zM726 320h28v28h-28zM824 320h28v28h-28zM950 320h28v28h-28zM1020 320h28v28h-28zM54 348h28v28h-28zM96 348h28v28h-28zM138 348h28v28h-28zM180 348h28v28h-28zM222 348h28v28h-28zM264 348h28v28h-28zM460 348h70v28h-70zM572 348h98v28h-98zM824 348h98v28h-98zM964 348h84v28h-84zM54 376h56v28h-56zM138 376h28v28h-28zM180 376h56v28h-56zM264 376h28v28h-28zM348 376h28v28h-28zM446 376h28v28h-28zM642 376h28v28h-28zM726 376h28v28h-28zM894 376h28v28h-28zM1020 376h28v28h-28zM68 404h84v28h-84zM194 404h84v28h-84zM446 404h98v28h-98zM642 404h28v28h-28zM824 404h98v28h-98zM964 404h70v28h-70z"/>
+  <text x="54" y="490" font-size="24" fill="#A9B4BC" >SPACE [Pause] | R [Reset] | Q [Quit]</text>
+  </g>
+</svg>
