@@ -6,6 +6,7 @@
 //! depends on a `zip` version with known vulnerabilities.
 
 use std::collections::HashMap;
+use std::str::FromStr;
 
 const SM_EQUAL: i32 = 1;
 const SM_LOWLINE: i32 = 2;
@@ -30,7 +31,7 @@ impl FIGlet {
         let first = lines
             .first()
             .ok_or("can not generate FIGlet font from empty string")?;
-        let header_line = HeaderLine::try_from(*first)?;
+        let header_line = HeaderLine::from_str(first)?;
         if (lines.len() as i32) < header_line.comment_lines + 1 {
             return Err("can't get comments from font".to_string());
         }
@@ -252,10 +253,10 @@ impl HeaderLine {
     }
 }
 
-impl TryFrom<&str> for HeaderLine {
-    type Error = String;
+impl FromStr for HeaderLine {
+    type Err = String;
 
-    fn try_from(header_line: &str) -> Result<Self, Self::Error> {
+    fn from_str(header_line: &str) -> Result<Self, Self::Err> {
         let infos: Vec<&str> = header_line.split_whitespace().collect();
 
         if infos.len() < 6 {
